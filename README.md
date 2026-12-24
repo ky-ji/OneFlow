@@ -10,6 +10,7 @@
 
 <p>
   <a href="https://arxiv.org/pdf/2612.37079"><img src="https://img.shields.io/badge/arXiv-2612.37079-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv 2612.37079" /></a>
+  <a href="https://huggingface.co/papers/2612.37079"><img src="https://img.shields.io/badge/Hugging_Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Paper" /></a>
   <a href="https://ky-ji.github.io/oneflow/"><img src="https://img.shields.io/badge/Project_Page-OneFlow-164A85?style=flat-square" alt="Project Page" /></a>
   <a href="https://ky-ji.github.io/oneflow/#film"><img src="https://img.shields.io/badge/Video-Overview-0F5E9C?style=flat-square" alt="Overview Video" /></a>
   <a href="https://github.com/ky-ji/OneFlow"><img src="https://img.shields.io/badge/Code-GitHub-24292F?style=flat-square&logo=github" alt="GitHub" /></a>
