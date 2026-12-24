@@ -20,6 +20,10 @@
 </p>
 
 <p>
+  <a href="https://paperswithcode.co/api/v1/papers/2612.37079/leaderboard-badge-link?eval=54935"><img src="https://paperswithcode.co/api/v1/papers/2612.37079/leaderboard-badge.svg?eval=54935&amp;live=1" alt="Papers with Code: #2 on SimplerEnv Google Robot" /></a>
+</p>
+
+<p>
   <a href="#performance">Performance</a> &nbsp;&bull;&nbsp;
   <a href="#overview-video">Video</a> &nbsp;&bull;&nbsp;
   <a href="#highlights">Highlights</a> &nbsp;&bull;&nbsp;
