@@ -282,8 +282,4 @@ If you find OneFlow useful in your research, please cite:
 
 Original OneFlow code and the `oneflow-policy` package as a whole are released under the [PolyForm Noncommercial License 1.0.0](LICENSE), which permits free use, modification, and distribution for academic research, personal study, and other noncommercial purposes. For commercial licensing inquiries, please contact the authors. Third-party model integrations and kernel utilities retain their respective upstream licenses in [LICENSES/](LICENSES) as documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-```text
-Required Notice: Copyright 2026 OneFlow Authors (https://github.com/ky-ji/OneFlow)
-```
-
 We thank the authors of [Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T), [Xiaomi-Robotics-0](https://github.com/XiaomiRobotics/Xiaomi-Robotics-0), [Fast-WAM](https://github.com/yuantianyuan01/FastWAM), [OpenWAM](https://github.com/OpenWAM-Official/OpenWAM), [Much Ado About Noising](https://github.com/simchowitzlabpublic/much-ado-about-noising), [Hugging Face Transformers](https://github.com/huggingface/transformers), [PyTorch3D](https://github.com/facebookresearch/pytorch3d), and [NVIDIA CUTLASS](https://github.com/NVIDIA/cutlass) for open-sourcing their models and libraries.
