@@ -69,9 +69,9 @@ Evaluated with GR00T N1.7 on a 7-DoF Franka robot, OneFlow+ cuts median RTX 4090
 
 <div align="center">
   <a href="https://ky-ji.github.io/oneflow/#film">
-    <img src="assets/video-cover.png" alt="Watch the OneFlow overview film (2:20) on the project page" width="90%" />
+    <img src="assets/video-cover.png" alt="Watch the OneFlow overview film (1:28) on the project page" width="90%" />
   </a>
-  <p><sub>Click to watch the 2:20 overview film and side-by-side real-world robot comparisons on the <a href="https://ky-ji.github.io/oneflow/#film">OneFlow project page</a>.</sub></p>
+  <p><sub>Click to watch the 1:28 overview film and side-by-side real-world robot comparisons on the <a href="https://ky-ji.github.io/oneflow/#film">OneFlow project page</a>.</sub></p>
 </div>
 
 ---
