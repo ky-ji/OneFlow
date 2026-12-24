@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "capability": [
+        8,
+        0
+      ],
+      "minimum_sms": 108,
+      "operators": {
+        "name": "sm80-wide-prefix",
+        "following_norm": true,
+        "image_attention": true,
+        "prefix_key_tile": 256
+      }
+    }
+  ]
+}

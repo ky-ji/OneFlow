@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use OneFlow in your research, please cite the paper below."
+title: "Parallelizing Flows for One-Pass Action Generation"
+type: software
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/ky-ji/OneFlow"
+url: "https://ky-ji.github.io/oneflow/"
+authors:
+  - family-names: Ji
+    given-names: Kangye
+    affiliation: Tsinghua University
+  - family-names: Zou
+    given-names: Yanze
+    affiliation: Tsinghua University
+  - family-names: Cui
+    given-names: Hanyun
+    affiliation: Tsinghua University
+  - family-names: Fang
+    given-names: Zhijian
+    affiliation: Tsinghua University
+  - family-names: Huang
+    given-names: Yuzhi
+    affiliation: Tsinghua University
+  - family-names: Jiang
+    given-names: Jingyan
+    affiliation: Tsinghua University; Velabot AI
+  - family-names: Wu
+    given-names: Chenglei
+    affiliation: Velabot AI
+  - family-names: Meng
+    given-names: Yuan
+    affiliation: Tsinghua University
+  - family-names: Wang
+    given-names: Zhi
+    affiliation: Tsinghua University
+preferred-citation:
+  type: article
+  title: "Parallelizing Flows for One-Pass Action Generation"
+  journal: "arXiv preprint arXiv:2612.37079"
+  year: 2026
+  url: "https://arxiv.org/pdf/2612.37079"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.37079"
+      description: "arXiv preprint identifier"
+  authors:
+    - family-names: Ji
+      given-names: Kangye
+    - family-names: Zou
+      given-names: Yanze
+    - family-names: Cui
+      given-names: Hanyun
+    - family-names: Fang
+      given-names: Zhijian
+    - family-names: Huang
+      given-names: Yuzhi
+    - family-names: Jiang
+      given-names: Jingyan
+    - family-names: Wu
+      given-names: Chenglei
+    - family-names: Meng
+      given-names: Yuan
+    - family-names: Wang
+      given-names: Zhi

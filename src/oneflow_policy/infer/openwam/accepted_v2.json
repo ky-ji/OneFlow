@@ -1,0 +1,58 @@
+{
+  "extends": "accepted",
+  "name": "a100-openwam-n10-v2",
+  "lt_overrides": [
+    {
+      "expert": "action_projections",
+      "shape": [
+        320,
+        9216,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 2
+      }
+    }
+  ],
+  "provenance": {
+    "description": "A100 SM80 autotuned operator plan for isolated OpenWAM N=10"
+  },
+  "coupled_ffn": {
+    "video": {
+      "config": 10,
+      "packed": true,
+      "sms": 108,
+      "splits": 1
+    }
+  },
+  "rope_partner_reuse": true,
+  "shared_state": true,
+  "cross_attention": {
+    "video": [
+      32,
+      32,
+      4,
+      false
+    ],
+    "action": [
+      32,
+      32,
+      4,
+      true
+    ]
+  },
+  "features": {
+    "time_precomputation": true,
+    "asynchronous_requests": true,
+    "pinned_noise": true,
+    "following_norm": true,
+    "vae_attention": true,
+    "fused_finite": true,
+    "inference_dispatch": true,
+    "metadata_watch": true,
+    "validation_overlap": true,
+    "prepared_camera_buffers": true
+  }
+}

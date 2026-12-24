@@ -1,0 +1,66 @@
+{
+  "fractal": {
+    "repository": "XiaomiRobotics/Xiaomi-Robotics-0-SimplerEnv-Google-Robot",
+    "revision": "3b6b1bf65cf9ffbf0865a9abc0b66ee338e0bee6",
+    "robot_type": "fractal_delta",
+    "metadata_action_length": 30,
+    "effective_action_horizon": 4,
+    "execute_steps": 4,
+    "native_steps": 5,
+    "padded_action_dim": 32,
+    "active_action_dim": 7,
+    "files": {
+      "modeling_mibot.py": "bcf26ea6e7da0714a5a61834337504a13f28d6b43ed9c4ff0fc93bb6a43c2a38",
+      "processing_mibot.py": "554e49f626c637c30f2f035363ff0f40d7d2de76722cc3a6c32fa25fd7bda42c",
+      "configuration_mibot.py": "8bc3ee9c34766036fffa2d6b9485043b792148f169cf7d30423a42ddb7c54b2a",
+      "config.json": "7dae2731c0946f5496aec395981895eff999b7e276c2d60589e078e55bef6f91",
+      "processor_config.json": "6a526f4eba58413920d4d68b5c3044181ad71244e2b78d66a1d05de2687b387b",
+      "preprocessor_config.json": "e5352dd5576ffb46d4c135f2d0d985e642705b40310ecb1e7c123fea9980cc41",
+      "tokenizer_config.json": "c12d8db5bd1973f5cfc377a4bfb1565a4055d52441e0f014cc7daa2e30cc3ae9"
+    },
+    "normalization_layout": {
+      "mean_shape": [
+        4,
+        32
+      ],
+      "std_shape": [
+        4,
+        32
+      ],
+      "rows_exactly_equal": true,
+      "explicit_h8_broadcast_supported": true
+    }
+  },
+  "bridge": {
+    "repository": "XiaomiRobotics/Xiaomi-Robotics-0-SimplerEnv-WidowX",
+    "revision": "3f25b13ea6007d44466e6ea9d2ffe460876142c5",
+    "robot_type": "bridge_delta",
+    "metadata_action_length": 30,
+    "effective_action_horizon": 4,
+    "execute_steps": 4,
+    "native_steps": 5,
+    "padded_action_dim": 32,
+    "active_action_dim": 7,
+    "files": {
+      "modeling_mibot.py": "bcf26ea6e7da0714a5a61834337504a13f28d6b43ed9c4ff0fc93bb6a43c2a38",
+      "processing_mibot.py": "554e49f626c637c30f2f035363ff0f40d7d2de76722cc3a6c32fa25fd7bda42c",
+      "configuration_mibot.py": "8bc3ee9c34766036fffa2d6b9485043b792148f169cf7d30423a42ddb7c54b2a",
+      "config.json": "7dae2731c0946f5496aec395981895eff999b7e276c2d60589e078e55bef6f91",
+      "processor_config.json": "6a526f4eba58413920d4d68b5c3044181ad71244e2b78d66a1d05de2687b387b",
+      "preprocessor_config.json": "b03f78411ef3f4a8014697425a59f186e2c5fc8a16fb3f53b00394e9e7cb32c7",
+      "tokenizer_config.json": "c12d8db5bd1973f5cfc377a4bfb1565a4055d52441e0f014cc7daa2e30cc3ae9"
+    },
+    "normalization_layout": {
+      "mean_shape": [
+        4,
+        32
+      ],
+      "std_shape": [
+        4,
+        32
+      ],
+      "rows_exactly_equal": true,
+      "explicit_h8_broadcast_supported": true
+    }
+  }
+}

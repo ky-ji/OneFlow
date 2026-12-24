@@ -1,0 +1,2428 @@
+{
+  "name": "a100-openwam-n10",
+  "torch": "2.7.1+cu128",
+  "triton": "3.3.1",
+  "capability": [
+    8,
+    0
+  ],
+  "sms": 108,
+  "cublaslt": 120803,
+  "lt": [
+    {
+      "expert": "video_projections",
+      "shape": [
+        120,
+        9216,
+        3072,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 1
+      }
+    },
+    {
+      "projection": "video.blocks.0.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "expert": "video_projections",
+      "shape": [
+        120,
+        3072,
+        3072,
+        true
+      ],
+      "selected": {
+        "packed": false,
+        "index": 1
+      }
+    },
+    {
+      "projection": "video.blocks.0.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.0.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.0.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "expert": "video",
+      "shape": [
+        120,
+        14336,
+        3072,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 1
+      }
+    },
+    {
+      "expert": "video",
+      "shape": [
+        120,
+        3072,
+        14336,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 0
+      }
+    },
+    {
+      "layer": "video.0",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.1.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.1.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.1.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.1.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.1",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.2.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.2.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.2.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.2.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.2",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.3.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.3.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.3.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.3.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.3",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.4.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.4.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.4.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.4.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.4",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.5.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.5.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.5.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.5.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.5",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.6.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.6.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.6.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.6.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.6",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.7.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.7.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.7.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.7.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.7",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.8.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.8.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.8.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.8.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.8",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.9.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.9.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.9.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.9.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.9",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.10.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.10.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.10.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.10.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.10",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.11.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.11.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.11.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.11.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.11",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.12.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.12.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.12.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.12.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.12",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.13.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.13.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.13.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.13.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.13",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.14.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.14.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.14.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.14.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.14",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.15.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.15.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.15.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.15.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.15",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.16.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.16.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.16.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.16.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.16",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.17.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.17.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.17.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.17.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.17",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.18.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.18.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.18.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.18.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.18",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.19.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.19.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.19.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.19.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.19",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.20.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.20.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.20.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.20.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.20",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.21.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.21.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.21.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.21.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.21",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.22.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.22.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.22.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.22.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.22",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.23.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.23.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.23.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.23.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.23",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.24.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.24.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.24.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.24.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.24",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.25.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.25.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.25.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.25.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.25",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.26.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.26.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.26.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.26.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.26",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.27.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.27.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.27.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.27.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.27",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.28.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.28.self_attn.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.28.cross_attn.native.q",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.28.cross_attn.native.o",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "layer": "video.28",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "projection": "video.blocks.29.self_attn.q.packed",
+      "rows": 120,
+      "use": true
+    },
+    {
+      "expert": "action_projections",
+      "shape": [
+        320,
+        9216,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 0
+      }
+    },
+    {
+      "projection": "action.blocks.0.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "expert": "action_projections",
+      "shape": [
+        320,
+        1024,
+        3072,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 0
+      }
+    },
+    {
+      "projection": "action.blocks.0.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "expert": "action_projections",
+      "shape": [
+        320,
+        3072,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 4
+      }
+    },
+    {
+      "projection": "action.blocks.0.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.0.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "expert": "action",
+      "shape": [
+        320,
+        4096,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 1
+      }
+    },
+    {
+      "expert": "action",
+      "shape": [
+        320,
+        1024,
+        4096,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 0
+      }
+    },
+    {
+      "layer": "action.0",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.1.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.1.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.1.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.1.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.1",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.2.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.2.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.2.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.2.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.2",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.3.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.3.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.3.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.3.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.3",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.4.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.4.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.4.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.4.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.4",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.5.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.5.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.5.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.5.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.5",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.6.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.6.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.6.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.6.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.6",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.7.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.7.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.7.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.7.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.7",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.8.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.8.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.8.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.8.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.8",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.9.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.9.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.9.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.9.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.9",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.10.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.10.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.10.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.10.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.10",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.11.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.11.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.11.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.11.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.11",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.12.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.12.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.12.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.12.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.12",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.13.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.13.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.13.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.13.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.13",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.14.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.14.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.14.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.14.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.14",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.15.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.15.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.15.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.15.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.15",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.16.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.16.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.16.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.16.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.16",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.17.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.17.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.17.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.17.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.17",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.18.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.18.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.18.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.18.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.18",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.19.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.19.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.19.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.19.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.19",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.20.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.20.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.20.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.20.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.20",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.21.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.21.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.21.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.21.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.21",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.22.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.22.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.22.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.22.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.22",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.23.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.23.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.23.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.23.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.23",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.24.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.24.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.24.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.24.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.24",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.25.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.25.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.25.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.25.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.25",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.26.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.26.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.26.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.26.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.26",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.27.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.27.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.27.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.27.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.27",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.28.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.28.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.28.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.28.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.28",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.29.self_attn.q.packed",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.29.self_attn.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.29.cross_attn.native.q",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.29.cross_attn.native.o",
+      "rows": 320,
+      "use": true
+    },
+    {
+      "layer": "action.29",
+      "rows": 320,
+      "use": false
+    },
+    {
+      "expert": "action_projections",
+      "shape": [
+        32,
+        9216,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": false,
+        "index": 0
+      }
+    },
+    {
+      "projection": "action.blocks.0.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "expert": "action_projections",
+      "shape": [
+        32,
+        1024,
+        3072,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 0
+      }
+    },
+    {
+      "projection": "action.blocks.0.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "expert": "action_projections",
+      "shape": [
+        32,
+        3072,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": false,
+        "index": 0
+      }
+    },
+    {
+      "projection": "action.blocks.0.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.0.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "expert": "action",
+      "shape": [
+        32,
+        4096,
+        1024,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 1
+      }
+    },
+    {
+      "expert": "action",
+      "shape": [
+        32,
+        1024,
+        4096,
+        true
+      ],
+      "selected": {
+        "packed": true,
+        "index": 3
+      }
+    },
+    {
+      "layer": "action.0",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.1.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.1.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.1.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.1.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.1",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.2.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.2.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.2.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.2.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.2",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.3.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.3.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.3.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.3.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.3",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.4.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.4.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.4.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.4.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.4",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.5.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.5.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.5.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.5.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.5",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.6.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.6.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.6.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.6.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.6",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.7.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.7.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.7.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.7.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.7",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.8.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.8.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.8.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.8.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.8",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.9.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.9.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.9.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.9.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.9",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.10.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.10.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.10.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.10.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.10",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.11.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.11.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.11.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.11.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.11",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.12.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.12.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.12.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.12.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.12",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.13.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.13.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.13.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.13.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.13",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.14.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.14.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.14.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.14.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.14",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.15.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.15.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.15.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.15.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.15",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.16.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.16.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.16.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.16.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.16",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.17.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.17.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.17.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.17.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.17",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.18.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.18.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.18.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.18.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.18",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.19.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.19.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.19.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.19.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.19",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.20.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.20.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.20.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.20.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.20",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.21.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.21.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.21.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.21.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.21",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.22.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.22.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.22.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.22.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.22",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.23.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.23.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.23.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.23.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.23",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.24.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.24.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.24.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.24.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.24",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.25.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.25.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.25.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.25.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.25",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.26.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.26.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.26.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.26.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.26",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.27.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.27.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.27.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.27.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.27",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.28.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.28.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.28.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.28.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.28",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.29.self_attn.q.packed",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.29.self_attn.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "projection": "action.blocks.29.cross_attn.native.q",
+      "rows": 32,
+      "use": false
+    },
+    {
+      "projection": "action.blocks.29.cross_attn.native.o",
+      "rows": 32,
+      "use": true
+    },
+    {
+      "layer": "action.29",
+      "rows": 32,
+      "use": false
+    }
+  ],
+  "provenance": {
+    "description": "A100 SM80 cuBLASLt operator plan for isolated OpenWAM N=10"
+  }
+}
