@@ -9,17 +9,13 @@
 </p>
 
 <p>
-  <a href="https://arxiv.org/pdf/2612.37079"><img src="https://img.shields.io/badge/arXiv-2612.37079-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv 2612.37079" /></a>
-  <a href="https://huggingface.co/papers/2612.37079"><img src="https://img.shields.io/badge/Hugging_Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Paper" /></a>
-  <a href="https://ky-ji.github.io/oneflow/"><img src="https://img.shields.io/badge/Project_Page-OneFlow-164A85?style=flat-square" alt="Project Page" /></a>
-  <a href="https://ky-ji.github.io/oneflow/#film"><img src="https://img.shields.io/badge/Video-Overview-0F5E9C?style=flat-square" alt="Overview Video" /></a>
-  <a href="https://github.com/ky-ji/OneFlow"><img src="https://img.shields.io/badge/Code-GitHub-24292F?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm_NC_1.0.0-2E7D32?style=flat-square" alt="License: PolyForm Noncommercial 1.0.0" /></a>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
-  <img src="https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch 2.1+" />
-</p>
-
-<p>
+  <a href="https://arxiv.org/pdf/2612.37079"><img src="https://img.shields.io/badge/arXiv-2612.37079-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white&amp;labelColor=3a3b45" alt="arXiv 2612.37079" /></a>
+  <a href="https://www.alphaxiv.org/abs/2612.37079"><img src="https://img.shields.io/badge/alphaXiv-Discuss-6366F1?style=flat&amp;labelColor=3a3b45" alt="alphaXiv" /></a>
+  <a href="https://ky-ji.github.io/oneflow/"><img src="https://img.shields.io/badge/Project_Page-OneFlow-164A85?style=flat&amp;labelColor=3a3b45" alt="Project Page" /></a>
+  <a href="https://ky-ji.github.io/oneflow/#film"><img src="https://img.shields.io/badge/Video-Overview-0F5E9C?style=flat&amp;labelColor=3a3b45" alt="Overview Video" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm_NC_1.0.0-2E7D32?style=flat&amp;labelColor=3a3b45" alt="License: PolyForm Noncommercial 1.0.0" /></a>
+  <br />
+  <a href="https://huggingface.co/papers/2612.37079"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fpapers%2F2612.37079&amp;query=%24.upvotes&amp;label=Daily%20Papers&amp;suffix=%20upvotes&amp;color=FFD21E&amp;labelColor=3a3b45&amp;logo=huggingface&amp;logoColor=FFD21E&amp;style=flat" alt="Hugging Face Daily Papers" /></a>
   <a href="https://paperswithcode.co/api/v1/papers/2612.37079/leaderboard-badge-link?eval=54935"><img src="https://paperswithcode.co/api/v1/papers/2612.37079/leaderboard-badge.svg?eval=54935&amp;live=1" alt="Papers with Code: #2 on SimplerEnv Google Robot" /></a>
   <a href="https://daily.leanrobo.com/?ref=badge"><img src="https://daily.leanrobo.com/badge.svg" alt="Featured in RoboDaily" /></a>
 </p>
